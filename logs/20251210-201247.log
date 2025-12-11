@@ -1,0 +1,30 @@
+WARNING : Could not find a target 'pdf', but found a target 'print' with format='pdf'; using this target.
+INFO    : Building target print
+INFO    : XSL conversion of C:\Users\sklka\Desktop\DigElect\source\main.ptx by C:\Users\sklka\.ptx\2.33.0\core\xsl\utilities\pretext-enhanced-source.xsl
+INFO    : successful application of C:\Users\sklka\.ptx\2.33.0\core\xsl\utilities\pretext-enhanced-source.xsl
+INFO    : Generating any needed assets.
+INFO    : Finished generating assets.
+
+INFO    : Preparing to build into C:\Users\sklka\Desktop\DigElect\output\print.
+INFO    : discovering source file's directory name: C:\Users\sklka\Desktop\DigElect\source
+INFO    : verifying and expanding input directory: C:\Users\sklka\Desktop\DigElect\source\../generated-assets
+INFO    : input directory expanded to absolute path: C:\Users\sklka\Desktop\DigElect\generated-assets
+INFO    : verifying and expanding input directory: C:\Users\sklka\Desktop\DigElect\source\../assets
+INFO    : input directory expanded to absolute path: C:\Users\sklka\Desktop\DigElect\assets
+INFO    : XSL conversion of C:\Users\sklka\Desktop\DigElect\source\main.ptx by C:\Users\sklka\.ptx\2.33.0\core\xsl\utilities\report-publisher-variables.xsl
+INFO    : successful application of C:\Users\sklka\.ptx\2.33.0\core\xsl\utilities\report-publisher-variables.xsl
+INFO    : converting C:\Users\sklka\Desktop\DigElect\source\main.ptx to LaTeX as C:\Users\sklka\AppData\Local\Temp\ptx-aht90j3r\main.tex
+INFO    : XSL conversion of C:\Users\sklka\Desktop\DigElect\source\main.ptx by C:\Users\sklka\.ptx\2.33.0\core\xsl\pretext-latex.xsl
+INFO    : messages from the log for XSL processing:
+INFO    : * PTX:INFO:   checking all deprecated elements.
+INFO    : successful application of C:\Users\sklka\.ptx\2.33.0\core\xsl\pretext-latex.xsl
+INFO    : Removing temporary directory C:\Users\sklka\AppData\Local\Temp\ptx-aht90j3r
+INFO    : Removing temporary directory C:\Users\sklka\AppData\Local\Temp\ptx-l6rkdk4i
+INFO    : Removing temporary directory C:\Users\sklka\AppData\Local\Temp\ptx-9nintfoy
+INFO    : 
+Finished build for target print. The output is in C:\Users\sklka\Desktop\DigElect\output\print.
+
+INFO    : 
+Success!  Built requested target(s) without errors.
+
+INFO    : 
